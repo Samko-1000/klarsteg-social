@@ -1,0 +1,106 @@
+[
+ {
+  "file": "2026-11-17-buero",
+  "tag": "Büroservice",
+  "eyebrow": "Für Bau- und Handwerksbetriebe in Wien",
+  "h1": "Tagsüber Baustelle.<em>Abends kein Büro mehr.</em>",
+  "sub": "Telefon, Angebote, Rechnungen und Ablage – Klarsteg übernimmt das Büro.",
+  "img": "w4c.png",
+  "imgpos": "left:-330px;bottom:-40px",
+  "card": {
+   "k": "Büroservice",
+   "v": "ab 290 € <small>/ Monat</small>",
+   "n": "Erstgespräch: 20 Minuten, kostenlos"
+  },
+  "css": ".city{height:800px}.city img{height:860px}"
+ },
+ {
+  "file": "2026-11-18-ana",
+  "style": "dark",
+  "tag": "Telefon",
+  "eyebrow": "Ana – die KI-Telefonassistentin von Klarsteg",
+  "h1": "Auf der Leiter.<em>Ana hebt ab.</em>",
+  "sub": "Sie nimmt verpasste Anrufe an und schickt Name, Nummer und Anliegen per WhatsApp oder SMS.",
+  "img": "w3c.png",
+  "imgpos": "left:-420px;bottom:-40px",
+  "card": {
+   "k": "Rund um die Uhr · DE und BKS",
+   "v": "89 € <small>/ Monat</small>",
+   "n": "inkl. 100 Gesprächsminuten"
+  },
+  "foot": "klarsteg.at",
+  "css": "body.dark .city img{height:840px}"
+ },
+ {
+  "file": "2026-11-19-rechnung",
+  "tag": "Rechnung",
+  "eyebrow": "Was ein Büro wirklich kostet",
+  "h1": "Vollzeit-Bürokraft –<em>oder ein Stundenpaket, das passt.</em>",
+  "extra": "<div class='bars'><div class='bar'><div class='row'><span class='l'>Eigene Bürokraft, Vollzeit</span><span class='p'>rund 3.640 €</span></div><div class='track'><div class='fill' style='width:100%;background:#9FB1B8'></div></div><div class='note'>pro Monat · 160 Stunden bezahlt, auch wenn nur ein Teil Büroarbeit ist</div></div><div class='bar' style='border-color:#BFE6DF'><div class='row'><span class='l'>Klarsteg Büroservice</span><span class='p' style='color:#1D7468'>ab 290 €</span></div><div class='track'><div class='fill' style='width:8%;background:#3FA89A'></div></div><div class='note'>pro Monat · fixes Stundenpaket, keine Lohnnebenkosten, kein Krankenstand</div></div></div><div class='fine'>Beispielrechnung: 2.400 € brutto, 14 Gehälter, rund 30 % Lohnnebenkosten, ohne Arbeitsplatz, Geräte und Software. Klarsteg-Pakete: 290 € (5 h), 490 € (10 h), 890 € (20 h), 1.390 € (35 h) pro Monat. <b style=\"color:#13303D\">klarsteg.at</b></div>",
+  "foot": "",
+  "img": "w6c.png",
+  "imgpos": "left:-150px;bottom:-80px",
+  "css": ".city{height:420px}.city:after{background:linear-gradient(#F7F6F2 0%,rgba(247,246,242,.5) 45%,rgba(247,246,242,.82) 100%)}.bars{top:600px;gap:32px}.bar{padding:38px 42px}.bar .l{font-size:30px}.bar .p{font-size:54px}.bar .note{font-size:23px}.fine{bottom:56px;font-size:19px;color:#465A63;background:rgba(255,255,255,.88);border-radius:20px;padding:16px 22px;backdrop-filter:blur(10px)}h1{font-size:72px;letter-spacing:-2.4px}"
+ },
+ {
+  "file": "2026-11-20-majstori",
+  "tag": "BS · HR · SR",
+  "eyebrow": "Za zanatske i građevinske firme u Beču",
+  "h1": "Vi radite na gradilištu.<em>Ured radi za vas.</em>",
+  "sub": "Telefon, ponude, računi i papiri – na bosanskom, hrvatskom i srpskom.",
+  "img": "w5c.png",
+  "imgpos": "left:-470px;bottom:-10px;height:900px",
+  "card": {
+   "k": "Klarsteg ured",
+   "v": "od 290 € <small>/ mjesečno</small>",
+   "n": "Prvi razgovor: 20 minuta, besplatno"
+  },
+  "foot": "klarsteg.at",
+  "css": ".city{height:800px}.city img{height:860px}"
+ },
+ {
+  "file": "2026-11-21-website",
+  "tag": "Website",
+  "eyebrow": "klarsteg.store · Websites für Wiener Betriebe",
+  "h1": "Erst sehen.<em>Dann zahlen.</em>",
+  "sub": "Die Website steht 48 Stunden nach Eingang von Fotos und Texten. Bezahlt wird erst, wenn sie online ist und gefällt.",
+  "img": "w1c.png",
+  "imgpos": "left:-560px;bottom:-10px;height:980px",
+  "card": {
+   "k": "Bauen lassen",
+   "v": "590 €",
+   "n": "oder Vorlage zum Selbermachen: 29 €"
+  },
+  "foot": "klarsteg.store",
+  "css": ".city{height:800px}.city img{height:860px}"
+ },
+ {
+  "file": "2026-11-22-mehrleistung",
+  "tag": "Tipp",
+  "eyebrow": "Aus 27 Jahren Bau und Büro",
+  "h1": "Was nicht notiert ist,<em>wird selten bezahlt.</em>",
+  "img": "w5c.png",
+  "imgpos": "left:-160px",
+  "css": ".city{height:700px}.city:after{background:linear-gradient(#F7F6F2 0%,rgba(247,246,242,.35) 40%,rgba(247,246,242,.2) 100%)}.list{top:620px;padding:30px 44px}.foot{bottom:52px}",
+  "extra": "<div class='list'><div class='li'><b>1</b><span>Zusatzarbeit am selben Tag aufschreiben – Datum, Uhrzeit, wer sie angeordnet hat.</span></div><div class='li'><b>2</b><span>Vor Ort gegenzeichnen lassen, solange alle noch wissen, worum es ging.</span></div><div class='li'><b>3</b><span>Fotos davor und danach machen.</span></div><div class='li'><b>4</b><span>Gleich in die nächste Rechnung übernehmen – nicht erst am Projektende.</span></div></div>",
+  "foot": "klarsteg.at",
+  "sub": "Vier Gewohnheiten, die bei Zusatzarbeiten Geld sichern."
+ },
+ {
+  "file": "2026-11-23-gruendung",
+  "style": "dark",
+  "tag": "Gründungsangebot",
+  "eyebrow": "Für die ersten fünf Kunden",
+  "h1": "Fünf Plätze.<em>20 % weniger in den ersten drei Monaten.</em>",
+  "sub": "Dazu 30 Tage Geld zurück auf den ersten Monat.",
+  "img": "w6c.png",
+  "imgpos": "left:-150px;bottom:-40px",
+  "css": "h1{font-size:78px}",
+  "card": {
+   "k": "Paket Standard · 20 h",
+   "v": "712 € <small>statt 890 €</small>",
+   "n": "Basis 232 € · Klein 392 € · Komfort 1.112 €"
+  },
+  "foot": "klarsteg.at"
+ }
+]
