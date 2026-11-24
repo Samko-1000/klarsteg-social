@@ -1,5 +1,20 @@
 [
  {
+  "file": "2026-11-24-ausfall",
+  "tag": "Büroservice",
+  "eyebrow": "Für Bau- und Handwerksbetriebe in Wien",
+  "h1": "Die Bürokraft fällt aus.<em>Und die Rechnungen warten.</em>",
+  "sub": "Klarsteg übernimmt das Büro im fixen Monatspaket. Ohne Anstellung und ohne Lohnnebenkosten.",
+  "img": "w4c.png",
+  "imgpos": "left:-300px;bottom:-40px",
+  "card": {
+   "k": "Büroservice",
+   "v": "ab 290 € <small>/ Monat</small>",
+   "n": "Erstgespräch: 20 Minuten, kostenlos"
+  },
+  "css": ".city{height:760px}.city img{height:900px}h1{font-size:80px}"
+ },
+ {
   "file": "2026-11-25-sprachnachricht",
   "tag": "Angebot",
   "eyebrow": "Für Bau- und Handwerksbetriebe in Wien",
