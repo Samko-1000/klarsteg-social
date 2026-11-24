@@ -1,0 +1,106 @@
+[
+ {
+  "file": "2026-11-25-sprachnachricht",
+  "tag": "Angebot",
+  "eyebrow": "Für Bau- und Handwerksbetriebe in Wien",
+  "h1": "Sprachnachricht schicken.<em>Das Angebot schreibt das Büro.</em>",
+  "sub": "Von der Baustelle kurz sagen, was gemacht wird. Angebot, Rechnung und Mahnung macht Klarsteg.",
+  "img": "w2c.png",
+  "imgpos": "left:-520px;bottom:-60px",
+  "card": {
+   "k": "Büroservice",
+   "v": "ab 290 € <small>/ Monat</small>",
+   "n": "Erstgespräch: 20 Minuten, kostenlos"
+  },
+  "css": ".city{height:1000px}.city img{height:1180px}h1{font-size:80px}"
+ },
+ {
+  "file": "2026-11-26-feierabend",
+  "style": "dark",
+  "tag": "Telefon",
+  "eyebrow": "Ana · die KI-Telefonassistentin von Klarsteg",
+  "h1": "Abends und am Wochenende.<em>Ana hebt ab.</em>",
+  "sub": "Name, Nummer und Anliegen kommen per WhatsApp oder SMS. Zurückgerufen wird, wann es passt.",
+  "img": "w4c.png",
+  "imgpos": "left:-420px;bottom:-40px",
+  "card": {
+   "k": "Rund um die Uhr · DE und BKS",
+   "v": "89 € <small>/ Monat</small>",
+   "n": "inkl. 100 Gesprächsminuten"
+  },
+  "foot": "klarsteg.at",
+  "css": "body.dark .city img{height:840px}h1{font-size:80px}"
+ },
+ {
+  "file": "2026-11-27-ana-bks",
+  "tag": "BS · HR · SR",
+  "eyebrow": "Ana · AI telefonska asistentica",
+  "h1": "Kupac zove na našem.<em>Ana se javlja.</em>",
+  "sub": "Ana priča njemački i bosanski, hrvatski, srpski. Ime, broj i razlog poziva stižu na WhatsApp ili SMS.",
+  "img": "w3c.png",
+  "imgpos": "left:-520px;bottom:-10px",
+  "card": {
+   "k": "Danju i noću",
+   "v": "89 € <small>/ mjesečno</small>",
+   "n": "100 minuta razgovora uključeno"
+  },
+  "foot": "klarsteg.at",
+  "css": ".city{height:950px}.city img{height:1060px}"
+ },
+ {
+  "file": "2026-11-28-vorlagen",
+  "tag": "Website",
+  "eyebrow": "klarsteg.store · eine Vorlage pro Gewerk",
+  "h1": "Die eigene Website.<em>Mit Vorlage um 29 €.</em>",
+  "sub": "Gewerk wählen, Namen, Texte und Fotos tauschen. Drei Designs, Impressum- und Datenschutz-Muster für Österreich.",
+  "img": "w1c.png",
+  "imgpos": "left:-640px;bottom:-30px",
+  "card": {
+   "k": "Vorlage",
+   "v": "29 €",
+   "n": "30 Tage Geld zurück"
+  },
+  "foot": "klarsteg.store",
+  "css": ".city{height:960px}.city img{height:1100px}"
+ },
+ {
+  "file": "2026-11-29-belege",
+  "tag": "Tipp",
+  "eyebrow": "Belege und Steuerberater",
+  "h1": "Belege monatlich sammeln.<em>Nicht im Jänner suchen.</em>",
+  "img": "w6c.png",
+  "imgpos": "left:-160px",
+  "css": "h1{font-size:76px;letter-spacing:-2.6px}.city{height:700px}.city:after{background:linear-gradient(#F7F6F2 0%,rgba(247,246,242,.35) 40%,rgba(247,246,242,.2) 100%)}.list{top:560px;padding:30px 44px}.foot{bottom:52px}",
+  "extra": "<div class='list'><div class='li'><b>1</b><span>Ein fixer Platz für alle Belege, eine Schachtel oder ein Ordner.</span></div><div class='li'><b>2</b><span>Jeden Beleg gleich am Handy abfotografieren, bevor er verblasst.</span></div><div class='li'><b>3</b><span>Einmal im Monat sortieren: Eingang, Ausgang, Bank.</span></div><div class='li'><b>4</b><span>Dafür ein fixer Termin im Kalender, zum Beispiel der Monatsletzte.</span></div></div>",
+  "foot": "klarsteg.at"
+ },
+ {
+  "file": "2026-11-30-gruender",
+  "style": "dark",
+  "tag": "Gründer",
+  "eyebrow": "Samir Kahrovic · Gründer von Klarsteg",
+  "h1": "27 Jahre Bau und Büro.<em>Jetzt für Betriebe in Wien.</em>",
+  "sub": "„Ich weiß, wie stressig es ist, wenn kein Personal auf Abruf da ist. Und Büroarbeit mache ich gern.“",
+  "img": "w5c.png",
+  "imgpos": "left:-150px;bottom:-40px",
+  "css": "h1{font-size:80px}",
+  "card": {
+   "k": "Erstgespräch",
+   "v": "20 Minuten",
+   "n": "kostenlos"
+  },
+  "foot": "klarsteg.at"
+ },
+ {
+  "file": "2026-12-01-mahnung",
+  "tag": "Tipp",
+  "eyebrow": "Rechnungen und Mahnungen",
+  "h1": "Wer früh erinnert,<em>wartet kürzer aufs Geld.</em>",
+  "sub": "Vier Schritte, damit offene Rechnungen nicht liegen bleiben.",
+  "img": "w2c.png",
+  "imgpos": "left:-160px",
+  "css": "h1{font-size:78px}.sub{margin-top:26px;font-size:30px}.city{height:700px}.city:after{background:linear-gradient(#F7F6F2 0%,rgba(247,246,242,.35) 40%,rgba(247,246,242,.2) 100%)}.list{top:640px;padding:26px 44px}.li{padding:15px 0}.foot{bottom:44px}",
+  "extra": "<div class='list'><div class='li'><b>1</b><span>Zahlungsziel mit Datum klar auf die Rechnung schreiben.</span></div><div class='li'><b>2</b><span>Kurz nach Fälligkeit freundlich erinnern, Rechnung gleich mitschicken.</span></div><div class='li'><b>3</b><span>Kommt nichts: schriftlich mahnen, mit neuer Frist.</span></div><div class='li'><b>4</b><span>Einmal pro Woche die offenen Rechnungen durchgehen.</span></div></div>",
+  "foot": "klarsteg.at"
+ }
+]
